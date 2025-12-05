@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptCraft Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Optional: Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-50 antialiased">
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-30 border-b border-slate-800 bg-slate-950/80 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-2">
+        <div class="flex h-8 w-8 items-center justify-center rounded-xl bg-indigo-500 text-sm font-semibold">
+          PC
+        </div>
+        <span class="text-lg font-semibold tracking-tight">
+          PromptCraft Studio
+        </span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden items-center gap-8 text-sm font-medium text-slate-200 md:flex">
+        <a href="#hero" class="hover:text-indigo-400 transition-colors">Home</a>
+        <a href="#services" class="hover:text-indigo-400 transition-colors">Services</a>
+        <a href="#contact" class="hover:text-indigo-400 transition-colors">Contact</a>
+        <a href="#footer" class="hover:text-indigo-400 transition-colors">More</a>
+        <a href="#contact" class="rounded-full bg-indigo-500 px-4 py-2 text-xs font-semibold tracking-wide text-white shadow-lg shadow-indigo-500/30 hover:bg-indigo-400 transition-colors">
+          Get Started
+        </a>
+      </div>
+
+      <!-- Mobile Button -->
+      <button id="mobile-menu-button"
+              class="inline-flex items-center justify-center rounded-lg border border-slate-700 p-2 text-slate-200 md:hidden"
+              aria-label="Toggle navigation">
+        <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"
+                d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="hidden h-5 w-5" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"
+                d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden border-t border-slate-800 bg-slate-950 md:hidden">
+      <div class="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 text-sm font-medium text-slate-200">
+        <a href="#hero" class="rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400 transition-colors">Home</a>
+        <a href="#services" class="rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400 transition-colors">Services</a>
+        <a href="#contact" class="rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400 transition-colors">Contact</a>
+        <a href="#footer" class="rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400 transition-colors">More</a>
+        <a href="#contact"
+           class="mt-2 rounded-full bg-indigo-500 px-3 py-2 text-center text-xs font-semibold tracking-wide text-white shadow-lg shadow-indigo-500/30 hover:bg-indigo-400 transition-colors">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="hero" class="relative overflow-hidden">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,_#4f46e533,_transparent_55%),_radial-gradient(circle_at_bottom,_#22d3ee33,_transparent_55%)]"></div>
+
+    <div class="relative mx-auto flex max-w-6xl flex-col gap-12 px-4 py-16 md:flex-row md:items-center md:py-20 lg:py-24">
+      <!-- Left: Text -->
+      <div class="max-w-xl space-y-6">
+        <span class="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-xs font-medium text-slate-300">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+          AI-Powered Frontend · Tailwind CSS
+        </span>
+
+        <h1 class="text-3xl font-bold tracking-tight text-slate-50 sm:text-4xl lg:text-5xl">
+          Ship beautiful UIs
+          <span class="bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-300 bg-clip-text text-transparent">
+            with just a prompt.
+          </span>
+        </h1>
+
+        <p class="text-sm leading-relaxed text-slate-300 sm:text-base">
+          PromptCraft Studio helps you turn structured prompts into production-ready,
+          responsive website sections. Clean layouts, modern visuals, and consistent
+          design — generated in seconds.
+        </p>
+
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a href="#contact"
+             class="inline-flex items-center justify-center rounded-full bg-indigo-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/30 hover:bg-indigo-400 transition-colors">
+            Start a project
+          </a>
+          <a href="#services"
+             class="inline-flex items-center justify-center rounded-full border border-slate-700 px-5 py-2.5 text-sm font-semibold text-slate-100 hover:border-slate-500 hover:bg-slate-900 transition-colors">
+            View capabilities
+          </a>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2 text-xs text-slate-400">
+          <div class="flex items-center gap-2">
+            <span class="h-5 w-5 rounded-full bg-emerald-500/20 text-[10px] flex items-center justify-center">99</span>
+            <span>Consistent responsive layouts</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="h-5 w-5 rounded-full bg-sky-500/20 text-[10px] flex items-center justify-center">AI</span>
+            <span>Optimized prompts for any LLM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Illustration / Card -->
+      <div class="flex-1">
+        <div class="mx-auto max-w-md rounded-2xl border border-slate-800 bg-slate-900/60 p-5 shadow-2xl shadow-indigo-500/20 backdrop-blur">
+          <div class="mb-3 flex items-center justify-between text-xs text-slate-400">
+            <div class="flex items-center gap-1.5">
+              <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+              Live preview
+            </div>
+            <span>AI-generated layout</span>
+          </div>
+
+          <div class="space-y-4 rounded-xl border border-slate-800 bg-slate-950/60 p-4 text-xs">
+            <div class="flex items-center justify-between text-[11px] text-slate-300">
+              <span>Hero Section</span>
+              <span class="rounded-full bg-slate-900 px-2 py-0.5 text-[10px] text-indigo-300">
+                Tailwind · Responsive
+              </span>
+            </div>
+
+            <div class="space-y-2 rounded-lg border border-slate-800 bg-slate-900/80 p-3">
+              <div class="h-2 w-24 rounded bg-slate-700"></div>
+              <div class="h-2 w-40 rounded bg-slate-800"></div>
+              <div class="mt-3 flex gap-2">
+                <div class="h-6 w-20 rounded-full bg-indigo-500/80"></div>
+                <div class="h-6 w-20 rounded-full bg-slate-800"></div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between text-[11px] text-slate-400">
+              <span>Consistent spacing · Mobile friendly</span>
+              <span class="rounded-full border border-emerald-500/40 px-2 py-0.5 text-emerald-300">
+                Pass
+              </span>
+            </div>
+          </div>
+
+          <p class="mt-4 text-[11px] text-slate-400">
+            “We use structured prompts to generate navigation bars, hero sections,
+            feature grids, forms, and footers that look great on any device.”
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICES / FEATURES -->
+  <section id="services" class="border-t border-slate-900 bg-slate-950/60">
+    <div class="mx-auto max-w-6xl px-4 py-16 sm:py-20">
+      <div class="mx-auto max-w-2xl text-center">
+        <h2 class="text-2xl font-semibold tracking-tight text-slate-50 sm:text-3xl">
+          Production-ready sections from a single prompt.
+        </h2>
+        <p class="mt-3 text-sm text-slate-400 sm:text-base">
+          We design prompts that reliably generate clean, responsive UI blocks —
+          perfect for landing pages, dashboards, and marketing sites.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Card 1 -->
+        <div class="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 shadow-lg shadow-slate-950/40">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/20">
+            <!-- Icon: layout -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-indigo-400" fill="none"
+                 viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="4" width="18" height="6" rx="1.5"></rect>
+              <rect x="3" y="14" width="8" height="6" rx="1.5"></rect>
+              <rect x="13" y="14" width="8" height="6" rx="1.5"></rect>
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-slate-50">
+            Structured Navigation Prompts
+          </h3>
+          <p class="text-xs text-slate-400">
+            Generate sticky, responsive navigation bars with brand, desktop links,
+            and mobile menus that work out of the box.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 shadow-lg shadow-slate-950/40">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/20">
+            <!-- Icon: monitor -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-sky-400" fill="none"
+                 viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+              <path d="M8 20h8"></path>
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-slate-50">
+            Hero & Landing Blocks
+          </h3>
+          <p class="text-xs text-slate-400">
+            Bold headlines, clear subtext, CTAs, and optional imagery built on a
+            two-column responsive layout.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 shadow-lg shadow-slate-950/40">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/20">
+            <!-- Icon: grid -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-400" fill="none"
+                 viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+              <rect x="4" y="4" width="7" height="7" rx="1.5"></rect>
+              <rect x="13" y="4" width="7" height="7" rx="1.5"></rect>
+              <rect x="4" y="13" width="7" height="7" rx="1.5"></rect>
+              <rect x="13" y="13" width="7" height="7" rx="1.5"></rect>
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-slate-50">
+            Feature Grids & Cards
+          </h3>
+          <p class="text-xs text-slate-400">
+            Beautiful feature cards with icons, titles, and descriptions arranged
+            in responsive grids for any screen size.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 shadow-lg shadow-slate-950/40">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-fuchsia-500/20">
+            <!-- Icon: form -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-fuchsia-400" fill="none"
+                 viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+              <path d="M4 6h16M4 10h10M4 14h8M4 18h6"></path>
+              <circle cx="18" cy="14" r="2"></circle>
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-slate-50">
+            Forms Ready for Validation
+          </h3>
+          <p class="text-xs text-slate-400">
+            Contact and lead forms with clear labels, focus states, and layouts
+            ready to plug into your backend or validation logic.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 shadow-lg shadow-slate-950/40">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/20">
+            <!-- Icon: footer -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-amber-300" fill="none"
+                 viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M3 15h18"></path>
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-slate-50">
+            Consistent Footers
+          </h3>
+          <p class="text-xs text-slate-400">
+            Link groups, social icons, and copyright lines in a layout that scales
+            well from mobile to desktop.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 shadow-lg shadow-slate-950/40">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-500/20">
+            <!-- Icon: repeat -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-200" fill="none"
+                 viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+              <path d="M4 7h11l-2.5-2.5M15 17H4l2.5 2.5"></path>
+              <path d="M10 9h6a4 4 0 0 1 0 8h-1"></path>
+            </svg>
+          </div>
+          <h3 class="text-sm font-semibold text-slate-50">
+            Reusable Prompt Systems
+          </h3>
+          <p class="text-xs text-slate-400">
+            Meta-prompts that can be reused across ChatGPT, Gemini, Claude, and
+            other tools for predictable outputs.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / LEAD FORM -->
+  <section id="contact" class="border-t border-slate-900 bg-slate-950/70">
+    <div class="mx-auto max-w-6xl px-4 py-16 sm:py-20">
+      <div class="grid gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+        <!-- Left copy -->
+        <div class="space-y-4">
+          <h2 class="text-2xl font-semibold tracking-tight text-slate-50 sm:text-3xl">
+            Tell us about your next UI.
+          </h2>
+          <p class="text-sm text-slate-400 sm:text-base">
+            Share a bit about your project and we’ll help you design prompt systems
+            that generate consistent, production-ready frontend components.
+          </p>
+          <div class="space-y-3 text-xs text-slate-400">
+            <div class="flex items-center gap-2">
+              <span class="h-5 w-5 rounded-full bg-emerald-500/20 text-[11px] flex items-center justify-center text-emerald-300">
+                ✓
+              </span>
+              <span>Clean, semantic HTML + Tailwind outputs</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="h-5 w-5 rounded-full bg-sky-500/20 text-[11px] flex items-center justify-center text-sky-300">
+                ✓
+              </span>
+              <span>Responsive layouts tested on mobile & desktop</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="h-5 w-5 rounded-full bg-indigo-500/20 text-[11px] flex items-center justify-center text-indigo-300">
+                ✓
+              </span>
+              <span>Prompts tuned for ChatGPT, Claude, Gemini and more</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 shadow-xl shadow-slate-950/50">
+          <form class="space-y-4" novalidate>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="space-y-1.5">
+                <label for="name" class="text-xs font-medium text-slate-200">
+                  Full name
+                </label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="Shivam Kumar"
+                  class="w-full rounded-lg border border-slate-700 bg-slate-950/80 px-3 py-2 text-sm text-slate-50 outline-none ring-0 transition-all placeholder:text-slate-500 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/50"
+                  required
+                />
+              </div>
+              <div class="space-y-1.5">
+                <label for="email" class="text-xs font-medium text-slate-200">
+                  Email address
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  class="w-full rounded-lg border border-slate-700 bg-slate-950/80 px-3 py-2 text-sm text-slate-50 outline-none ring-0 transition-all placeholder:text-slate-500 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/50"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="space-y-1.5">
+                <label for="phone" class="text-xs font-medium text-slate-200">
+                  Phone (optional)
+                </label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  placeholder="+91 98765 43210"
+                  class="w-full rounded-lg border border-slate-700 bg-slate-950/80 px-3 py-2 text-sm text-slate-50 outline-none ring-0 transition-all placeholder:text-slate-500 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/50"
+                />
+              </div>
+              <div class="space-y-1.5">
+                <label for="project-type" class="text-xs font-medium text-slate-200">
+                  Project type
+                </label>
+                <select
+                  id="project-type"
+                  name="project-type"
+                  class="w-full rounded-lg border border-slate-700 bg-slate-950/80 px-3 py-2 text-sm text-slate-50 outline-none ring-0 transition-all focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/50"
+                >
+                  <option value="">Select an option</option>
+                  <option>Marketing website</option>
+                  <option>Dashboard UI</option>
+                  <option>Component library</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="message" class="text-xs font-medium text-slate-200">
+                Brief about your project
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Share a short description of the UI sections or prompts you need..."
+                class="w-full rounded-lg border border-slate-700 bg-slate-950/80 px-3 py-2 text-sm text-slate-50 outline-none ring-0 transition-all placeholder:text-slate-500 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/50"
+                required
+              ></textarea>
+            </div>
+
+            <div class="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center sm:justify-between">
+              <p class="text-[11px] text-slate-500">
+                By submitting, you agree to be contacted about your project.
+              </p>
+              <button
+                type="submit"
+                class="inline-flex items-center justify-center rounded-full bg-indigo-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/30 hover:bg-indigo-400 transition-colors"
+              >
+                Submit inquiry
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="border-t border-slate-900 bg-slate-950">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:py-12">
+      <div class="grid gap-8 sm:grid-cols-[minmax(0,1.3fr)_repeat(3,minmax(0,1fr))]">
+        <!-- Brand + description -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-2">
+            <div class="flex h-8 w-8 items-center justify-center rounded-xl bg-indigo-500 text-sm font-semibold">
+              PC
+            </div>
+            <span class="text-sm font-semibold tracking-tight text-slate-50">
+              PromptCraft Studio
+            </span>
+          </div>
+          <p class="text-xs text-slate-400">
+            A prompt-first approach to frontend development — clean, responsive,
+            and production-ready UI blocks generated from structured instructions.
+          </p>
+        </div>
+
+        <!-- Column 1 -->
+        <div>
+          <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-300">
+            Product
+          </h3>
+          <ul class="mt-3 space-y-1.5 text-xs text-slate-400">
+            <li><a href="#hero" class="hover:text-indigo-400 transition-colors">Overview</a></li>
+            <li><a href="#services" class="hover:text-indigo-400 transition-colors">Capabilities</a></li>
+            <li><a href="#contact" class="hover:text-indigo-400 transition-colors">Pricing (on request)</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div>
+          <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-300">
+            Resources
+          </h3>
+          <ul class="mt-3 space-y-1.5 text-xs text-slate-400">
+            <li><span class="cursor-default text-slate-500">Prompt templates</span></li>
+            <li><span class="cursor-default text-slate-500">UI pattern library</span></li>
+            <li><span class="cursor-default text-slate-500">Design guidelines</span></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div>
+          <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-300">
+            Connect
+          </h3>
+          <ul class="mt-3 space-y-1.5 text-xs text-slate-400">
+            <li><span class="cursor-default">contact@promptcraft.studio</span></li>
+            <li><span class="cursor-default">Remote · Worldwide</span></li>
+          </ul>
+
+          <div class="mt-3 flex gap-3">
+            <!-- Social icons (placeholder links) -->
+            <a href="#" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-700 hover:border-indigo-500 hover:bg-indigo-500/10 transition-colors">
+              <!-- Twitter icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-slate-200" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.5 7.5a5.5 5.5 0 0 1-1.6 4 8.9 8.9 0 0 1-6.4 2.5 8.1 8.1 0 0 1-4.4-1.3.4.4 0 0 1 0-.7 3.9 3.9 0 0 0 2.4-.8 2.8 2.8 0 0 1-2.2-2.7.4.4 0 0 1 .5-.3 2.9 2.9 0 0 0 1.1-.1 2.8 2.8 0 0 1-2-2.6v-.1a.4.4 0 0 1 .6-.3 7.8 7.8 0 0 0 5.5 2.8 2.8 2.8 0 0 1 4.8-2 4.9 4.9 0 0 0 1.6-.7.4.4 0 0 1 .6.3 2.9 2.9 0 0 1-1.2 1.6 5.6 5.6 0 0 0 1.2-.3.4.4 0 0 1 .4.6Z"/>
+              </svg>
+            </a>
+            <a href="#" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-700 hover:border-indigo-500 hover:bg-indigo-500/10 transition-colors">
+              <!-- GitHub icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-slate-200" viewBox="0 0 24 24" fill="currentColor">
+                <path fill-rule="evenodd"
+                      d="M12 2C6.47 2 2 6.58 2 12.25c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.48 0-.24-.01-1.03-.01-1.86-2.49.56-3.02-1.09-3.02-1.09-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.58 2.36 1.13 2.94.86.09-.67.35-1.13.63-1.39-1.99-.23-4.08-1.03-4.08-4.6 0-1.02.35-1.85.93-2.51-.1-.23-.41-1.18.09-2.46 0 0 .76-.25 2.5.96a8.1 8.1 0 0 1 4.56 0c1.73-1.21 2.49-.96 2.49-.96.5 1.28.19 2.23.1 2.46.58.66.93 1.49.93 2.51 0 3.58-2.1 4.37-4.1 4.6.36.32.68.95.68 1.92 0 1.39-.01 2.51-.01 2.85 0 .26.18.59.69.48A10.01 10.01 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"
+                      clip-rule="evenodd"/>
+              </svg>
+            </a>
+            <a href="#" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-700 hover:border-indigo-500 hover:bg-indigo-500/10 transition-colors">
+              <!-- LinkedIn icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-slate-200" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M5.5 3.5A2.5 2.5 0 1 1 3 6a2.5 2.5 0 0 1 2.5-2.5ZM4 9h3v12H4Zm6.5 0h2.9l.1 1.5h.1a3.4 3.4 0 0 1 3-1.7c3.2 0 3.8 2.1 3.8 4.9V21H17v-6.1c0-1.4-.1-3.1-2-3.1s-2.3 1.5-2.3 3V21h-3Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-col items-center justify-between gap-3 border-t border-slate-900 pt-4 text-[11px] text-slate-500 sm:flex-row">
+        <p>© <span id="year"></span> PromptCraft Studio. All rights reserved.</p>
+        <p>Built with Tailwind CSS · Generated via prompt engineering.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS: Mobile nav toggle + year -->
+  <script>
+    const mobileBtn = document.getElementById("mobile-menu-button");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const iconMenu = document.getElementById("icon-menu");
+    const iconClose = document.getElementById("icon-close");
+
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+        iconMenu.classList.toggle("hidden");
+        iconClose.classList.toggle("hidden");
+      });
+    }
+
+    const yearSpan = document.getElementById("year");
+    if (yearSpan) {
+      yearSpan.textContent = new Date().getFullYear();
+    }
+  </script>
+</body>
+</html>
